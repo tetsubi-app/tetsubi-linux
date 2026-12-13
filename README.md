@@ -26,7 +26,9 @@ flatpak install --user Tetsubi-<version>-x86_64.flatpak
 
 ### Other packages
 
-`.deb` (Debian, Ubuntu), `.rpm` (Fedora, openSUSE) and an `.AppImage` are on the [main project's releases](https://github.com/tetsubi-app/tetsubi/releases/latest). These play through mpv: the `.deb` installs it for you; with the `.rpm` or AppImage, install `mpv` (on Fedora, `mpv-libs`). They tell you when a newer version is out; the Flatpak updates through Flatpak instead.
+`.deb` (Debian, Ubuntu), `.rpm` (Fedora, openSUSE) and an `.AppImage` are on the [latest release](https://github.com/tetsubi-app/tetsubi-linux/releases/latest), next to the Flatpak. These play through mpv: the `.deb` installs it for you; with the `.rpm` or AppImage, install `mpv` (on Fedora, `mpv-libs`). They tell you when a newer version is out; the Flatpak updates through Flatpak instead.
+
+The Android APK is there too.
 
 Only x86-64 builds are made for now.
 
@@ -44,4 +46,4 @@ Add `--delete-data` to remove your login, settings and downloaded albums as well
 
 ## Problems and ideas
 
-Please open an issue on the [main project](https://github.com/tetsubi-app/tetsubi/issues), or get in touch through [tetsubi.app](https://tetsubi.app).
+Please open an issue [here](https://github.com/tetsubi-app/tetsubi-linux/issues), or get in touch through [tetsubi.app](https://tetsubi.app).
