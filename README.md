@@ -2,6 +2,8 @@
 
 Tetsubi is a music player for your own [Jellyfin](https://jellyfin.org/) server, built around listening to whole albums. This page is where the Linux app is released. It's free; if you enjoy it, you can [support it on Ko-fi](https://ko-fi.com/jake74).
 
+![Tetsubi on Linux, showing Home with an album released on this day and favourite albums](images/home.png)
+
 Website and support: [tetsubi.app](https://tetsubi.app). Tetsubi is made by DEKIRU Ltd and isn't affiliated with the Jellyfin project.
 
 ## Install
