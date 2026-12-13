@@ -30,7 +30,7 @@ flatpak install --user Tetsubi-<version>-x86_64.flatpak
 
 The Android APK is there too.
 
-Only x86-64 builds are made for now.
+Only x86-64 Linux builds are made for now.
 
 ## Get release emails
 
